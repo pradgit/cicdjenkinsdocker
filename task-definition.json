@@ -11,7 +11,7 @@
   "taskRoleArn": "arn:aws:iam::119558579476:role/ecsTaskRole",
   "containerDefinitions": [
     {
-      "name": "my-container",
+      "name": "cicdjenkins",
       "image": "IMAGE_PLACEHOLDER",
       "essential": true,
       "portMappings": [
